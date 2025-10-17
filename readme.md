@@ -36,6 +36,16 @@ gka 的目标是将设计师导出的序列帧图片转化为可以直接上线�
 - 输出 CSS、Canvas、SVG、微信公众号等多种模板代码与预览页面；
 - 产出经过去重、裁剪、拆分、压缩后的雪碧图与元数据，减小资源体积、提升加载速度。
 
+## Demo 演示
+
+| 模板 | 功能亮点 | 在线预览 |
+| --- | --- | --- |
+| CSS | 直接生成基于 CSS Keyframe 的动画，适合网页快速集成 | [打开示例](./docs/demos/css/gka.html) |
+| Canvas | 使用 Canvas 绘制并控制帧序列，展示 JS 数据流 | [打开示例](./docs/demos/canvas/gka.html) |
+| SVG | 输出自适应的 SVG 动画，支持动态缩放 | [打开示例](./docs/demos/svg/gka.html) |
+
+> 在项目仓库中直接打开上述 HTML 文件即可预览；部署完成后可通过 https://gka.js.org/demos/ 路径访问在线版本。
+
 在线官方文档：[https://gka.js.org](https://gka.js.org)
 
 ![gka-show](https://user-images.githubusercontent.com/10385585/28651130-77b0bc80-72b2-11e7-9c42-7aad9e5774a7.jpg)
